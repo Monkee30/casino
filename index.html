@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Velvet Crown — a refined social casino experience." />
+    <title>Velvet Crown — Play in style</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Velvet Crown home">
+        <span class="brand-mark">♛</span><span>VELVET <b>CROWN</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="#games">Games</a><a href="#rewards">Rewards</a><a href="#about">About</a>
+      </nav>
+      <div class="header-actions"><button class="login">Log in</button><button class="join" data-open-modal>Join the club <span>→</span></button></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>✦</span> Welcome to the inner circle</div>
+          <h1>Luck favors<br /><em>the bold.</em></h1>
+          <p>Step into a world of timeless games, elevated rewards, and unforgettable moments.</p>
+          <div class="hero-actions"><button class="primary" data-scroll-games>Explore games <span>→</span></button><button class="watch" data-open-modal><span class="play-icon">▶</span> Play the experience</button></div>
+          <div class="trust"><span>● Secure play</span><span>◆ Fair games</span><span>♛ Members first</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative casino chips and playing cards">
+          <div class="halo"></div>
+          <div class="card card-back"><div class="card-pattern">♛</div></div>
+          <div class="card card-ace"><span>A</span><b>♠</b><span class="bottom">A</span></div>
+          <div class="chip chip-red"><i></i><strong>100</strong></div>
+          <div class="chip chip-gold"><i></i><strong>50</strong></div>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">✦</div><div class="spark spark-c">·</div>
+        </div>
+      </section>
+
+      <section class="games-section" id="games">
+        <div class="section-heading"><div><span class="kicker">THE HOUSE COLLECTION</span><h2>Find your table.</h2></div><a href="#games">View all games <span>→</span></a></div>
+        <div class="filters" role="group" aria-label="Filter games">
+          <button class="selected" data-filter="all">All games</button><button data-filter="table">Table classics</button><button data-filter="slots">Signature slots</button><button data-filter="live">Live casino</button>
+        </div>
+        <div class="game-grid">
+          <article class="game-card feature" data-category="table">
+            <div class="game-visual roulette"><span class="game-badge">HOUSE FAVORITE</span><div class="roulette-wheel"><div>♛</div></div></div>
+            <div class="game-info"><div><p>TABLE CLASSIC</p><h3>Royal Roulette</h3></div><button class="round-button" data-game="Royal Roulette" aria-label="Play Royal Roulette">→</button></div>
+          </article>
+          <article class="game-card" data-category="table">
+            <div class="game-visual blackjack"><span class="game-badge dark">MOST PLAYED</span><div class="mini-card ten">10<br>♥</div><div class="mini-card ace">A<br>♠</div><div class="chip-stack">♛</div></div>
+            <div class="game-info"><div><p>TABLE CLASSIC</p><h3>Velvet Blackjack</h3></div><button class="round-button" data-game="Velvet Blackjack" aria-label="Play Velvet Blackjack">→</button></div>
+          </article>
+          <article class="game-card" data-category="slots">
+            <div class="game-visual slots"><div class="slot-machine"><span>7</span><span>♛</span><span>◆</span></div><div class="slot-glow"></div></div>
+            <div class="game-info"><div><p>SIGNATURE SLOT</p><h3>Gilded Fortune</h3></div><button class="round-button" data-game="Gilded Fortune" aria-label="Play Gilded Fortune">→</button></div>
+          </article>
+          <article class="game-card" data-category="live">
+            <div class="game-visual live"><span class="live-dot">● LIVE</span><div class="dealer"><div class="dealer-head"></div><div class="dealer-body"></div></div><div class="table-line"></div></div>
+            <div class="game-info"><div><p>LIVE CASINO</p><h3>Salon Baccarat</h3></div><button class="round-button" data-game="Salon Baccarat" aria-label="Play Salon Baccarat">→</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="rewards" id="rewards">
+        <div><span class="kicker">THE CROWN SOCIETY</span><h2>Every hand has<br />its rewards.</h2><p>Play your way through five exclusive tiers and unlock tailored rewards, private tables, and unforgettable experiences.</p><button class="light-button" data-open-modal>Discover membership <span>→</span></button></div>
+        <div class="membership-card"><div class="membership-top"><span>♛</span><small>MEMBER SINCE<br><b>2026</b></small></div><strong>VELVET CROWN</strong><p>THE CROWN SOCIETY</p><div class="membership-bottom"><span>•••• &nbsp; •••• &nbsp; 8247</span><span>OBSIDIAN</span></div></div>
+      </section>
+    </main>
+
+    <footer id="about"><a class="brand" href="#"><span class="brand-mark">♛</span><span>VELVET <b>CROWN</b></span></a><p>For entertainment only. Play responsibly. 18+</p><span>© 2026 Velvet Crown</span></footer>
+
+    <dialog id="play-modal"><button class="close" aria-label="Close">×</button><span class="modal-crown">♛</span><p class="kicker">YOUR SEAT AWAITS</p><h2>Welcome to the club.</h2><p>Create a free account to explore the full Velvet Crown experience.</p><form method="dialog"><label>Email address<input type="email" placeholder="you@example.com" required /></label><button class="primary">Continue <span>→</span></button></form><small>No purchase necessary. For entertainment purposes only.</small></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
